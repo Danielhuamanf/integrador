@@ -57,7 +57,9 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-# Equipo y aportes
+## Equipo y aportes
 Proyecto universitario desarrollado en equipo (UTP).
 
-- **Axel Bazán** ([@axeljeanpiero10](https://github.com/axeljeanpiero10))
+- **Daniel Huamán** ([@Danielhuamanf](https://github.com/Danielhuamanf)): estructura del sistema, base de datos y módulos de ventas, clientes, almacenes, envíos y pagos.
+- **Charles** ([@CharlesNicolay](https://github.com/CharlesNicolay)): módulos de incidencias y monitoreo.
+- **Axel Bazán** ([@axeljeanpiero10](https://github.com/axeljeanpiero10)): participación en el desarrollo del sistema como integrante del equipo.
